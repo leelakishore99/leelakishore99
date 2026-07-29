@@ -10,28 +10,30 @@
 
 ---
 
+---
+
 ## 🛠️ Core Tech Stack & Tools
 
 ### Primary Automation Tools
 <p align="left">
-  <img src="https://shields.io" alt="playwright" />
-  <img src="https://shields.io" alt="typescript" />
-  <img src="https://shields.io" alt="nodejs" />
+  <img src="https://shields.io" alt="Playwright" />
+  <img src="https://shields.io" alt="TypeScript" />
+  <img src="https://shields.io" alt="NodeJS" />
 </p>
 
 ### Framework Foundations & Supporting Ecosystems
 <p align="left">
-  <img src="https://shields.io" alt="selenium" />
-  <img src="https://shields.io" alt="java" />
-  <img src="https://shields.io" alt="testng" />
+  <img src="https://shields.io" alt="Selenium" />
+  <img src="https://shields.io" alt="Java" />
+  <img src="https://shields.io" alt="TestNG" />
 </p>
 
 ### CI/CD, Version Control & API Tracking
 <p align="left">
-  <img src="https://shields.io" alt="githubactions" />
-  <img src="https://shields.io" alt="jenkins" />
-  <img src="https://shields.io" alt="postman" />
-  <img src="https://shields.io" alt="mysql" />
+  <img src="https://shields.io" alt="GitHub Actions" />
+  <img src="https://shields.io" alt="Jenkins" />
+  <img src="https://shields.io" alt="Postman" />
+  <img src="https://shields.io" alt="MySQL" />
 </p>
 
 ---
@@ -40,3 +42,4 @@
 <p align="left">
   <img src="https://vercel.app" alt="Leela's GitHub Stats" />
 </p>
+
